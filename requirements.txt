@@ -1,0 +1,3 @@
+fonttools>=4.69,<5
+Pillow>=10,<14
+
