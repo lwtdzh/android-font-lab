@@ -24,7 +24,7 @@ python3 -m venv .venv
   --title 'OPPO Sans 4.0' \
   --package-id A4991002
 
-# 只执行文件安装和扫描；最后由用户在 i主题中点击应用。
+# 只执行文件安装；不打开 i主题、进入字体页或应用字体。
 python3 scripts/install_vivo_itz.py build/ColorOS17.itz
 ```
 

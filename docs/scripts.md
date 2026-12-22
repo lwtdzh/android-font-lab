@@ -27,7 +27,7 @@ python3 -m venv .venv
 
 ## `install_vivo_itz.py`
 
-把单个 `.itz` 推入 ADB 可见的设备目录，修改其所有者为 `u0_a237`（仅在当前验证了该 UID 的 V2419A 上默认启用）、停止主题 App、复制包并再次启动扫描。最后点击应用是显式的人工步骤。
+把单个 `.itz` 推入 ADB 可见的设备目录，修改其所有者为 `u0_a237`（仅在当前验证了该 UID 的 V2419A 上默认启用）、停止主题 App 并复制包。文件安装完成后脚本立即结束，不会通过 ADB 启动主题 App、进入字体页、选择或应用字体。后续扫描和应用由用户自行决定。
 
 ```sh
 python3 scripts/install_vivo_itz.py build/my-font.itz --serial ADB_SERIAL

@@ -42,11 +42,9 @@ cp {shlex.quote(remote)} {shlex.quote(target)}
 chmod 777 {shlex.quote(target)}
 chown {OWNER} {shlex.quote(target)}
 am force-stop com.bbk.theme
-am start -n com.bbk.theme/.Theme
 """
     adb(serial, "shell", "su -c " + shlex.quote(script))
-    print("Package copied and i主题 launched.")
-    print("Wait for local-font scanning, then tap 我的 → 字体 → the new font → 应用.")
+    print("Package installed. i主题 was not opened and no font was applied.")
     print("If replacing an existing font, back up and move its old /data/vfonts/<title>.ttf before reapplying.")
     print("Back up your previous font first; no automatic /system changes are made.")
 
